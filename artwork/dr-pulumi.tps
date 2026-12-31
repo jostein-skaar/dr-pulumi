@@ -207,6 +207,7 @@
         </struct>
         <key>individualSpriteSettings</key>
         <map type="IndividualSpriteSettingsMap">
+            <key type="filename">assets/bullet/bullet-001.png</key>
             <key type="filename">assets/enemies/enemies-001.png</key>
             <struct type="IndividualSpriteSettings">
                 <key>pivotPoint</key>
@@ -266,6 +267,7 @@
                     <filename>assets/hero</filename>
                     <filename>assets/enemies</filename>
                     <filename>assets/tiles</filename>
+                    <filename>assets/bullet</filename>
                 </array>
             </struct>
         </map>
